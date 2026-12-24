@@ -9,7 +9,7 @@
   <a href="https://docs.heir.es"><img src="https://img.shields.io/badge/docs-docs.heir.es-0f172a?style=for-the-badge" alt="Documentation" /></a>
   <a href="https://api.heir.es/api/docs"><img src="https://img.shields.io/badge/API-Swagger_UI-2563eb?style=for-the-badge" alt="API docs" /></a>
   <a href="https://api.heir.es/api/docs/openapi.json"><img src="https://img.shields.io/badge/OpenAPI-3.0-85ea2d?style=for-the-badge" alt="OpenAPI" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="MIT License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-blue?style=for-the-badge" alt="MIT + NO CLAUDE License (MITNC-1.0)" /></a>
 </p>
 
 <p align="center">
@@ -315,7 +315,7 @@ Never put real API keys in issues, PRs, or screenshots.
 
 ## License
 
-[MIT](LICENSE) © HEIR Labs
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), a source-available license, © HEIR Labs
 
 ---
 
